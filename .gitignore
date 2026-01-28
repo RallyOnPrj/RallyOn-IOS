@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdata
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+
+# Xcode workspace (ignore unless you intentionally share one)
+*.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage (uncomment if used)
+# Pods/
+# Carthage/Build/
+
+# JetBrains
+.idea/
+
+# VS Code (optional)
+.vscode/
+
+# Misc
+*.swp
+*~
